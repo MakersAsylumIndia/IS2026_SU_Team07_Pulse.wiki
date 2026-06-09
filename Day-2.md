@@ -1,6 +1,3 @@
 ## DAY 2
 
-This is your daily notepad / diary.  
-Make notes, add information, what did you learn today, what worked, what failed.  
-Add photos and videos.  
-___
+On Day 2 we continued to build our skills by advancing in woodworking by learning to work with power tools then we continued our day by learning the steps to successfully prototype a project
