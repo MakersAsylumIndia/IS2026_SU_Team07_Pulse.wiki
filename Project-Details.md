@@ -16,5 +16,5 @@ Is there any additional information you would like to share about this project -
 ___
 
 ## TLDR
-Describe your project in 140 characters
+PULSE is an interactive art installation that translates a person's real-time physiological state into dynamic, generative visual displays. A biometric sensor measures the user's heart rate and heart rate variability (HRV) continuously, feeding that data into a microcontroller that drives a large-scale LED matrix.
 ___
