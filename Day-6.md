@@ -1,6 +1,4 @@
 ## DAY 6
 
-This is your daily notepad / diary.  
-Make notes, add information, what did you learn today, what worked, what failed.  
-Add photos and videos.  
+Today we resoldered our matrix and continued working on the code for the sensors. We also designed the enclosure for our project, which we will 3D print and laser cut for some pieces. We made a presentation for our project and practiced our pitches.  
 ___
